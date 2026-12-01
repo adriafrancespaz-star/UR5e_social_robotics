@@ -25,6 +25,13 @@ steps:
     duration: 3.0
     sleep_after: 1.0
 
+  - name: medium
+    target_xyz: [0, -400, 500]
+    target_rpy: [90.0, 0.0, 0.0]
+    seed_from_joint_states: true
+    duration: 3.0
+    sleep_after: 1.0
+
   - name: right_handshake
     target_xyz: [300, -400, 500]
     target_rpy: [90.0, 0.0, 0.0]
