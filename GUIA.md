@@ -1,4 +1,4 @@
-## PREVIOUD
+## PREVIOUS
 ```bash
 sudo apt update
 sudo apt install ros-humble-ur
