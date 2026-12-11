@@ -49,7 +49,7 @@ ros2 topic pub --once /social_behavior std_msgs/msg/String \
 ros2 topic pub --once /social_behavior std_msgs/msg/String \
   "{data: 'give5'}"
 ros2 topic pub --once /social_behavior std_msgs/msg/String \
-  "{data: '<motion_name>'}"
+  "{data: 'custom_motion'}"
 ```
 
 
